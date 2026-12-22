@@ -87,7 +87,7 @@ Before ASU I tested autonomous drone systems at TiHAN IIT-Hyderabad and did FEA 
 ## Technical Stack
 
 ```
-Languages        Python, C++ (basics), MATLAB
+Languages        Python, C++, MATLAB
 Deep Learning    PyTorch, torchvision, Ultralytics YOLOv8
 Vision           OpenCV, Open3D, PCL, imageio
 Robotics         ROS 2 (Humble and Jazzy), Gazebo Harmonic, rclpy, TF2, rosbag2
