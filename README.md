@@ -3,7 +3,7 @@
 **Robotics engineer. Perception and autonomy.**
 MS Robotics and Autonomous Systems Engineering, Arizona State University, Dec 2026. Tempe, AZ.
 
-**Portfolio:** https://gvk-engine.github.io
+**Portfolio:** https://vamshikrishna-gadde.vercel.app
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GVK-Engine/GVK-Engine/output/github-snake-dark.svg">
