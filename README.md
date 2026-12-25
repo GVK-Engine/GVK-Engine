@@ -5,6 +5,15 @@ Arizona State University, Tempe, AZ, Dec 2026
 
 ---
 
+**Portfolio:** https://gvk-engine.github.io
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GVK-Engine/GVK-Engine/output/github-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/GVK-Engine/GVK-Engine/output/github-snake.svg">
+</picture>
+
+---
+
 I build autonomous perception systems from scratch.
 Not tutorials. Not wrappers. The actual math, the actual physics, the actual code.
 
